@@ -48,6 +48,13 @@
 
 <br>
 
+**Iniciação Científica - Previsão de Velocidade do Vento com Inteligência Artificial - MLOps**
+> Pipeline computacional para fusão de dados LiDAR e ERA5 aplicados à previsão climática costeira modularizado em MLOps.
+> <br>
+> [![Acessar Repositório](https://img.shields.io/badge/Acessar_Código-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ig0r-or/MLOps-Wind-Speed-Forecasting-Using-LiDAR-ERA5) [![Tecnologia](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](#)
+
+<br>
+
 **Observatório do Mundo do Trabalho - IFSULDEMINAS**
 > Plataforma de integração e visualização de dados utilizando técnicas de BI.
 > <br>
