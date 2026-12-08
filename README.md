@@ -12,7 +12,6 @@
 </p>
 
 <!-- Telemetria nativa (sem depender de Linux) -->
-![Repos](https://img.shields.io/github/repositories/Ig0r-or?style=flat-square&color=2F80ED&labelColor=0D1117&label=repos)
 ![Followers](https://img.shields.io/github/followers/Ig0r-or?style=flat-square&color=2F80ED&labelColor=0D1117&label=followers)
 ![Last Commit](https://img.shields.io/github/last-commit/Ig0r-or/Ig0r-or?style=flat-square&color=2F80ED&labelColor=0D1117&label=profile%20update)
 
