@@ -3,15 +3,7 @@
 <!-- Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:2F80ED&height=180&section=header&text=Ig0r-or&fontSize=42&fontColor=2F80ED&fontAlignY=38&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%7C%20Data%20Science%20%7C%20Desenvolvimento&descAlignY=62&descColor=c9d1d9" width="100%" />
 
-<h1>Olá, eu sou o Igor! 👋</h1>
-
-<h3>Desenvolvedor e Entusiasta de Tecnologia 💻</h3>
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=435&lines=Sistemas+de+Informa%C3%A7%C3%A3o+-+Univ%C3%A1s;Data+AI+Analytics" alt="Typing SVG" />
-</p>
-
-<!-- Telemetria nativa (sem depender de Linux) -->
+<!-- Telemetria nativa -->
 ![Followers](https://img.shields.io/github/followers/Ig0r-or?style=flat-square&color=2F80ED&labelColor=0D1117&label=followers)
 ![Last Commit](https://img.shields.io/github/last-commit/Ig0r-or/Ig0r-or?style=flat-square&color=2F80ED&labelColor=0D1117&label=profile%20update)
 
