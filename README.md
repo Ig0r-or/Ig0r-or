@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:2F80ED&height=180&section=header&text=Ig0r-or&fontSize=42&fontColor=2F80ED&fontAlignY=38&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%7C%20Data%20AI%20Analytics%20%7C%20Desenvolvimento&descAlignY=62&descColor=c9d1d9" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:2F80ED&height=180&section=header&text=Ig0r-or&fontSize=42&fontColor=2F80ED&fontAlignY=38&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%7C%20Data%20Science%20%7C%20Desenvolvimento&descAlignY=62&descColor=c9d1d9" width="100%" />
 
 <h1>Olá, eu sou o Igor! 👋</h1>
 
